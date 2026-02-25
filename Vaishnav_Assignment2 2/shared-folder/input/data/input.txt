@@ -1,0 +1,4 @@
+DocA machine learning algorithms are used for data analysis
+DocB deep learning and neural networks process large data sets
+DocC data mining techniques extract patterns from databases
+DocD artificial intelligence includes machine learning and deep learning
